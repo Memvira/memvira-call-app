@@ -1,2 +1,2 @@
 # memvira-call-app
-A Chrome/Brave side panel AI assistant supporting multiple LLM providers with project memory and session wrap-up
+A privacy call & messaging app
